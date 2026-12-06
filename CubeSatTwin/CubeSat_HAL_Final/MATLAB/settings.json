@@ -1,0 +1,16 @@
+{
+  "layout_confirmed": true,
+  "grid_length_mm": 3,
+  "surface_tolerance_mm": 0.2,
+  "relative_singular_cutoff": 0.02,
+  "min_singular_ue_per_N": 5,
+  "noise_ue": 5,
+  "modeled_loads": "top_xyz",
+  "damping_ratio": 0.02,
+  "gauge_factor": 2.0,
+  "bridge_factor": 0.5,
+  "mesh_mm": 2,
+  "excitation_ratio": 1.0,
+  "gauge_factor_confirmed": false,
+  "excitation_ratio_confirmed": false
+}

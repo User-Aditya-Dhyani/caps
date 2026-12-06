@@ -1,0 +1,24 @@
+{
+  "load_names": [
+    "Top Fx",
+    "Top Fy",
+    "Top compression"
+  ],
+  "estimated_load_N": [
+    -3.331074931600997,
+    -3.422045652117945,
+    1.0815138158484094
+  ],
+  "partial": false,
+  "mismatch": true,
+  "residual_ue": 55.511071342557756,
+  "rank": 3,
+  "material": {
+    "E_Pa": 2390000000.0,
+    "nu": 0.399,
+    "rho_kg_m3": 1040,
+    "yield_reference_Pa": 41400000.0,
+    "source": "Creo ABS properties explicitly confirmed by user; printed prototype not calibrated.",
+    "confirmed": true
+  }
+}

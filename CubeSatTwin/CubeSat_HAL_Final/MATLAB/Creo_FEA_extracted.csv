@@ -1,0 +1,28 @@
+source,filename_load_N,result_window,title,unit,legend_min,legend_max,study,scale_factor
+2NEWTON.rwd,2,von_mises_stress,von Mises Stress Animation,MPa,3.26127556e-05,0.471824229,Analysis1,1.000000
+2NEWTON.rwd,2,displacement_fringe,Displacement Magnitude Fringe,mm,0.0,0.0316513292,Analysis1,1.000000
+2NEWTON.rwd,2,prin_stress,Principal Stress Vectors,MPa,-0.680541158,0.320563734,Analysis1,1.000000
+4NEWTON.rwd,4,von_mises_stress,von Mises Stress Animation,MPa,6.52255112e-05,0.943648458,Analysis2,1.000000
+4NEWTON.rwd,4,displacement_fringe,Displacement Magnitude Fringe,mm,0.0,0.0633026585,Analysis2,1.000000
+4NEWTON.rwd,4,prin_stress,Principal Stress Vectors,MPa,-1.36108232,0.641127467,Analysis2,1.000000
+8NEWTON.rwd,8,von_mises_stress,von Mises Stress Animation,MPa,0.000130451022,1.88729692,Analysis3,1.000000
+8NEWTON.rwd,8,displacement_fringe,Displacement Magnitude Fringe,mm,0.0,0.126605317,Analysis3,1.000000
+8NEWTON.rwd,8,prin_stress,Principal Stress Vectors,MPa,-2.72216463,1.28225493,Analysis3,1.000000
+15NEWTON.rwd,15,von_mises_stress,von Mises Stress Animation,MPa,0.000244595663,3.53868151,Analysis4,1.000000
+15NEWTON.rwd,15,displacement_fringe,Displacement Magnitude Fringe,mm,0.0,0.23738496,Analysis4,1.000000
+15NEWTON.rwd,15,prin_stress,Principal Stress Vectors,MPa,-5.10405874,2.40422797,Analysis4,1.000000
+30NEWTON.rwd,30,von_mises_stress,von Mises Stress Animation,MPa,0.000489191327,7.07736301,Analysis5,1.000000
+30NEWTON.rwd,30,displacement_fringe,Displacement Magnitude Fringe,mm,0.0,0.47476992,Analysis5,1.000000
+30NEWTON.rwd,30,prin_stress,Principal Stress Vectors,MPa,-10.2081175,4.80845594,Analysis5,1.000000
+50NEWTON.rwd,50,von_mises_stress,von Mises Stress Animation,MPa,0.000815318897,11.7956057,Analysis6,1.000000
+50NEWTON.rwd,50,displacement_fringe,Displacement Magnitude Fringe,mm,0.0,0.79128325,Analysis6,1.000000
+50NEWTON.rwd,50,prin_stress,Principal Stress Vectors,MPa,-17.0135288,8.0140934,Analysis6,1.000000
+100NEWTON.rwd,100,von_mises_stress,von Mises Stress Animation,MPa,0.00163063779,23.5912113,Analysis7,1.000000
+100NEWTON.rwd,100,displacement_fringe,Displacement Magnitude Fringe,mm,0.0,1.5825665,Analysis7,1.000000
+100NEWTON.rwd,100,prin_stress,Principal Stress Vectors,MPa,-34.0270576,16.0281868,Analysis7,1.000000
+500NEWTON.rwd,500,von_mises_stress,von Mises Stress Animation,MPa,0.00815318897,117.956055,Analysis8,1.000000
+500NEWTON.rwd,500,displacement_fringe,Displacement Magnitude Fringe,mm,0.0,7.91283226,Analysis8,1.000000
+500NEWTON.rwd,500,prin_stress,Principal Stress Vectors,MPa,-170.135284,80.1409302,Analysis8,1.000000
+1000NEWTON.rwd,1000,von_mises_stress,von Mises Stress Animation,MPa,0.0163063779,235.912109,Analysis9,1.000000
+1000NEWTON.rwd,1000,displacement_fringe,Displacement Magnitude Fringe,mm,0.0,15.8256645,Analysis9,1.000000
+1000NEWTON.rwd,1000,prin_stress,Principal Stress Vectors,MPa,-340.270569,160.28186,Analysis9,1.000000

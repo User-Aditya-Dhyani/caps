@@ -1,0 +1,28 @@
+# Normalize text files
+* text=auto eol=lf
+
+# Source code
+*.c text eol=lf
+*.h text eol=lf
+*.py text eol=lf
+*.m text eol=lf
+*.ld text eol=lf
+*.s text eol=lf
+*.ioc text eol=lf
+*.csv text eol=lf
+*.json text eol=lf
+
+# Windows scripts
+*.bat text eol=crlf
+*.cmd text eol=crlf
+
+# Binary files
+*.stl -text
+*.step -text
+*.png binary
+*.jpg binary
+*.pdf binary
+*.zip binary
+*.mat binary
+*.elf binary
+*.bin binary

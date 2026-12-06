@@ -1,0 +1,62 @@
+# Python environments
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+*.egg-info/
+
+# STM32 generated build artifacts
+**/Debug/
+**/Release/
+**/build/
+*.o
+*.d
+*.elf
+*.hex
+*.bin
+*.map
+*.list
+*.su
+*.cyclo
+
+# STM32CubeIDE local workspace
+.metadata/
+*.launch
+*.log
+
+# MATLAB generated results
+**/StructuralResults/
+*.mat
+*.asv
+*.m~
+
+# Generated FEM model
+/FEM_Model/
+/FEM_Model.zip
+
+# C++ dependencies and build caches
+vcpkg_installed/
+CMakeFiles/
+CMakeCache.txt
+
+# Experimental recordings
+recordings/
+logs/
+exports/
+
+# IDE settings
+.vscode/
+.idea/
+
+# Operating system files
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# Temporary files
+*.tmp
+*.bak
+*.zip

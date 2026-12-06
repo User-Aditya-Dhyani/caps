@@ -1,0 +1,19 @@
+{
+  "active": "creo_photo",
+  "creo_photo": {
+    "E_Pa": 2390000000.0,
+    "nu": 0.399,
+    "rho_kg_m3": 1040,
+    "yield_reference_Pa": 41400000.0,
+    "source": "Creo ABS properties explicitly confirmed by user; printed prototype not calibrated.",
+    "confirmed": true
+  },
+  "datasheet": {
+    "E_Pa": 2500000000.0,
+    "nu": 0.35,
+    "rho_kg_m3": 1060,
+    "yield_reference_Pa": 45000000.0,
+    "source": "User ABS datasheet ISO 527/1183; Poisson ratio is assumed reference, not datasheet.",
+    "confirmed": false
+  }
+}
