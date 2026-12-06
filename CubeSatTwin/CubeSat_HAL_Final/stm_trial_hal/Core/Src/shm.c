@@ -8,7 +8,7 @@ extern UART_HandleTypeDef huart2;
 #define TARE_N 50
 #define WAIT_MS 1000u
 #define SCK_PORT GPIOA
-#define SCK_PIN GPIO_PIN_4
+#define SCK_PIN GPIO_PIN_0
 /* Set GPIO_PULLUP only after verifying DOUT <= VDD+0.3 V.
  * With 5 V logic, internal pulls must be OFF. Floating wires cannot be
  * reliably detected without suitable external bias / level translation. */
@@ -18,20 +18,22 @@ extern UART_HandleTypeDef huart2;
  * Assign only physically wired, verified GPIOs. Index 0 = hardware CH1. */
 typedef struct { GPIO_TypeDef *port; uint16_t pin; } ChannelPin;
 static const ChannelPin pins[CHANNELS] = {
-	    {GPIOA, GPIO_PIN_1},  /* CH1 - A1 - Y */
-	    {GPIOC, GPIO_PIN_1},  /* CH2 - A4 - Y */
-	    {GPIOA, GPIO_PIN_0},  /* CH3 - A0 - X */
-	    {GPIOB, GPIO_PIN_0},  /* CH4 - A3 - X */
-	    {NULL, 0},
-	    {NULL, 0},
-	    {NULL, 0},
-	    {NULL, 0},
-	    {NULL, 0},
-	    {NULL, 0},
-	    {NULL, 0},
-	    {NULL, 0},
-	    {NULL, 0},
-	    {NULL, 0} /* CH14 */
+    {GPIOB, GPIO_PIN_0},  /* CH1 - V2S3 - A3 */
+    {GPIOB, GPIO_PIN_4},  /* CH2 - V4S3 - D5 */
+    {GPIOA, GPIO_PIN_4},  /* CH3 - V1S3 - A2 */
+    {GPIOA, GPIO_PIN_10}, /* CH4 - V3S3 - D2 */
+
+    {GPIOA, GPIO_PIN_1},  /* CH5 - V1S2 - A1 */
+    {GPIOC, GPIO_PIN_1},  /* CH6 - Horizontal - A4 */
+    {GPIOB, GPIO_PIN_5},  /* CH7 - Horizontal - D4 */
+
+    {NULL, 0},           /* CH8 */
+    {NULL, 0},           /* CH9 */
+    {NULL, 0},           /* CH10 */
+    {NULL, 0},           /* CH11 */
+    {NULL, 0},           /* CH12 */
+    {NULL, 0},           /* CH13 */
+    {NULL, 0}            /* CH14 */
 };
 static uint32_t enabled, frame, quarantined;
 static int32_t baseline[CHANNELS];
@@ -65,10 +67,13 @@ void SHM_Init(void) {
         GPIO_TypeDef *p=pins[i].port; uint16_t bit=pins[i].pin;
         if(!p && !bit) continue;
         if((p!=GPIOA && p!=GPIOB && p!=GPIOC)||!bit||(bit&(bit-1))||
-           (p==GPIOA && (bit&(GPIO_PIN_2|GPIO_PIN_3|GPIO_PIN_4|GPIO_PIN_5|GPIO_PIN_13|GPIO_PIN_14)))||
+           (p==SCK_PORT && (bit&SCK_PIN))||
+           (p==GPIOA && (bit&(GPIO_PIN_2|GPIO_PIN_3|GPIO_PIN_5|GPIO_PIN_13|GPIO_PIN_14)))||
            (p==GPIOB && (bit&(GPIO_PIN_2|GPIO_PIN_3)))||
            (p==GPIOC && (bit&(GPIO_PIN_13|GPIO_PIN_14|GPIO_PIN_15)))) {
-            send("# Invalid or reserved pin assignment\r\n"); Error_Handler(); return;
+            send("# Invalid or reserved pin assignment\r\n");
+            Error_Handler();
+            return;
         }
         for(unsigned j=0;j<i;j++) if(pins[j].port==p&&pins[j].pin==bit) {
             send("# Duplicate DOUT assignment\r\n"); Error_Handler(); return;
